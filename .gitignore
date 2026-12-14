@@ -1,0 +1,4 @@
+# Secrets (global rules, section 2.1): real values live only on the server, never in git.
+.env
+.env.*
+!.env.example
